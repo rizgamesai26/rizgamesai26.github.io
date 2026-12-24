@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Riz Games: free PC games made with AI</title>
+<meta name="description" content="Two free Windows games made with AI: Epoch and Grid &amp; Grave. One small launcher installs them and keeps them up to date.">
+<meta property="og:title" content="Riz Games: free PC games made with AI"><meta property="og:description" content="Epoch and Grid &amp; Grave. Free for Windows."><meta property="og:image" content="https://rizgamesai26.github.io/core.png">
+<link rel="icon" href="icon.png">
+<style>
+:root{--ink:#070a1c;--text:#eef3ff;--soft:#b4bfe0;--amber:#ffa133;--cyan:#4fe0ff;--violet:#8a4dff}
+*{box-sizing:border-box}img{height:auto}
+body{margin:0;color:var(--text);background:radial-gradient(70rem 40rem at 10% -10%,#0d3f73,transparent 65%),radial-gradient(60rem 45rem at 105% 35%,#3a1272,transparent 65%),var(--ink);font:1.0625rem/1.55 Bahnschrift,"DIN Alternate","Segoe UI",system-ui,sans-serif;min-height:100vh}
+main{max-width:60rem;margin:0 auto;padding:2rem 1.25rem 3rem}
+header{display:grid;grid-template-columns:auto 1fr;gap:1.5rem 2.5rem;align-items:center}
+header img{width:clamp(7rem,26vw,15rem);aspect-ratio:1;border-radius:50%;box-shadow:0 0 3.5rem #3f7bff66}
+h1{font-size:clamp(2.1rem,6.4vw,3.9rem);line-height:1.04;margin:0 0 .6rem;text-wrap:balance}
+p{margin:0;color:var(--soft);max-width:44ch}
+.get{margin:2rem 0 2.75rem}
+.button{display:inline-block;background:linear-gradient(90deg,#ffb545,#ff8a1c);color:#141a2c;font-weight:700;font-size:1.25rem;text-decoration:none;padding:.95rem 1.9rem;border-radius:99px;box-shadow:0 .4rem 2rem #ff8a1c55}
+.button:hover{filter:brightness(1.08)}.button:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
+.get p{margin-top:.8rem;font-size:.97rem}
+.phone{display:none;border:1px solid var(--cyan);border-radius:1rem;padding:1rem 1.2rem;max-width:34rem}
+.phone b{color:var(--text);display:block;font-size:1.15rem}
+.phone button{font:inherit;font-weight:700;margin-top:.8rem;background:none;color:var(--cyan);border:1px solid currentColor;border-radius:99px;padding:.55rem 1.2rem;cursor:pointer}
+.on-phone .phone{display:block}.on-phone .button,.on-phone .size{display:none}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.5rem}
+article{border-radius:1.25rem;overflow:hidden;background:#0d1330;border:2px solid var(--edge)}
+article img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+article div{padding:1.1rem 1.25rem 1.35rem}h2{margin:0 0 .25rem;font-size:1.6rem}
+.mb{margin-top:.5rem;font-size:.92rem;color:var(--text)}
+details{margin-top:2.5rem;color:var(--soft)}summary{cursor:pointer;color:var(--text)}details p{margin-top:.6rem;max-width:62ch}
+@media(max-width:34rem){header{grid-template-columns:1fr;gap:1.25rem}}
+</style></head>
+<body><main>
+<header><img src="core.png" alt="" width="360" height="360"><div><h1>Free PC games, made with AI</h1><p>One small launcher installs both games and keeps them up to date.</p></div></header>
+<section class="get">
+<a class="button" href="https://github.com/rickjaruiz/riz-games/releases/latest/download/RizGames-Setup.exe">Download for Windows</a>
+<p class="size">Free, no account needed. For Windows 10 or 11. The launcher is about 4 MB; you choose which games to install.</p>
+<div class="phone"><b>These games run on a Windows PC</b><p>Open this page on your PC: rizgamesai26.github.io</p><button type="button">Send the link to myself</button></div>
+</section>
+<section class="games">
+<article style="--edge:#2f8bffaa"><img src="epoch.jpg" alt="A village of tiled houses around a campfire in Epoch" width="960" height="540"><div><h2>Epoch</h2><p>Lead your people from the Stone Age to beyond.</p><p class="mb">Free, 50 MB download</p></div></article>
+<article style="--edge:#ffa133aa"><img src="grid-and-grave.jpg" alt="Friends riding a jeep through a small town in Grid &amp; Grave" width="960" height="540"><div><h2>Grid &amp; Grave</h2><p>Survive the dead, alone or with friends.</p><p class="mb">Free, 850 MB download</p></div></article>
+</section>
+<details><summary>Windows shows a warning when I open it</summary><p>The launcher is new, so Windows may say it doesn’t recognise the publisher. Only continue if you downloaded it from this page: choose “More info”, then “Run anyway”.</p></details>
+</main>
+<script>
+if (/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) document.body.classList.add('on-phone');
+document.querySelector('.phone button').onclick = async e => { const url = 'https://rizgamesai26.github.io/'; try { if (navigator.share) await navigator.share({ title: 'Riz Games', url }); else { await navigator.clipboard.writeText(url); e.target.textContent = 'Link copied'; } } catch {} };
+</script></body></html>
