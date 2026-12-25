@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Riz Games: free PC games made with AI</title>
 <meta name="description" content="Two free Windows games made with AI: Epoch and Grid &amp; Grave. One small launcher installs them and keeps them up to date.">
-<meta property="og:title" content="Riz Games: free PC games made with AI"><meta property="og:description" content="Epoch and Grid &amp; Grave. Free for Windows."><meta property="og:image" content="https://rizgamesai26.github.io/core.png">
+<meta property="og:title" content="Riz Games: free PC games made with AI"><meta property="og:description" content="Epoch and Grid &amp; Grave. Free for Windows."><meta property="og:image" content="https://rizgamesai26.github.io/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://rizgamesai26.github.io/"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
 <style>
 :root{--ink:#070a1c;--text:#eef3ff;--soft:#b4bfe0;--amber:#ffa133;--cyan:#4fe0ff;--violet:#8a4dff}
@@ -20,13 +20,15 @@ p{margin:0;color:var(--soft);max-width:44ch}
 .phone{display:none;border:1px solid var(--cyan);border-radius:1rem;padding:1rem 1.2rem;max-width:34rem}
 .phone b{color:var(--text);display:block;font-size:1.15rem}
 .phone button{font:inherit;font-weight:700;margin-top:.8rem;background:none;color:var(--cyan);border:1px solid currentColor;border-radius:99px;padding:.55rem 1.2rem;cursor:pointer}
-.on-phone .phone{display:block}.on-phone .button,.on-phone .size{display:none}
+.on-phone .phone{display:block}.on-phone .button,.on-phone .size,.on-phone .warn{display:none}
 .games{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.5rem}
-article{border-radius:1.25rem;overflow:hidden;background:#0d1330;border:2px solid var(--edge)}
+article{display:flex;flex-direction:column;border-radius:1.25rem;overflow:hidden;background:#0d1330;border:2px solid var(--edge)}
 article img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
-article div{padding:1.1rem 1.25rem 1.35rem}h2{margin:0 0 .25rem;font-size:1.6rem}
-.mb{margin-top:.5rem;font-size:.92rem;color:var(--text)}
-details{margin-top:2.5rem;color:var(--soft)}summary{cursor:pointer;color:var(--text)}details p{margin-top:.6rem;max-width:62ch}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:3px;margin:auto 0 0;padding:0;list-style:none}.shots a{display:block;position:relative}.shots img{aspect-ratio:1}.shots a:hover img{filter:brightness(1.1)}.shots a:focus-visible{outline:3px solid var(--cyan);outline-offset:-4px}
+.film span{position:absolute;inset:auto 0 0;padding:2.6rem .8rem .7rem;background:linear-gradient(transparent,#070a1ce6);color:var(--text);font-weight:700;line-height:1.25}.film::after{content:"";position:absolute;left:.7rem;top:.7rem;width:2.6rem;height:2.6rem;border-radius:50%;background:#ff8a1c url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8.5 6v12l10-6z' fill='%23141a2c'/%3E%3C/svg%3E") center/70% no-repeat;box-shadow:0 .2rem 1rem #0008}
+article>div{padding:1.1rem 1.25rem 1.35rem}h2{margin:0 0 .25rem;font-size:1.6rem}
+article ul:not(.shots){margin:.7rem 0 0;padding-left:1.15rem;color:var(--soft)}.mb{margin-top:.5rem;font-size:.92rem;color:var(--text)}
+.warn{margin-top:1.1rem;max-width:34rem;border:1px solid #b4bfe055;border-radius:1rem;padding:.7rem 1.1rem;color:var(--soft)}summary{cursor:pointer;color:var(--text)}.get .warn p{margin-top:.6rem;max-width:62ch}summary:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
 .info{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.5rem 2.5rem;margin-top:2.75rem}
 .info h2{font-size:1.25rem}.info p+p{margin-top:.4rem}.info a,footer a{color:var(--cyan)}a:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
 footer{margin-top:2.5rem;font-size:.92rem;color:var(--soft)}footer p{max-width:62ch}footer p+p{margin-top:.4rem}
@@ -37,18 +39,18 @@ footer{margin-top:2.5rem;font-size:.92rem;color:var(--soft)}footer p{max-width:6
 <section class="get">
 <a class="button" href="https://github.com/rizgamesai26/riz-games/releases/latest/download/RizGames-Setup.exe">Download for Windows</a>
 <p class="size">Free, no account needed. For Windows 10 or 11. The launcher is about 4 MB; you choose which games to install.</p>
+<details class="warn"><summary>Did your browser or Windows show a warning?</summary><p>The launcher is new, so they may not recognise it yet. Only continue if you downloaded it from this page.</p><p><b>Edge</b> may hold the download back: point at it in the downloads list, choose the three dots, then “Keep”, “Show more” and “Keep anyway”.</p><p><b>Windows</b> may say it protected your PC: choose “More info”, then “Run anyway”.</p></details>
 <div class="phone"><b>These games run on a Windows PC</b><p>Open this page on your PC: rizgamesai26.github.io</p><button type="button">Send the link to myself</button></div>
 </section>
 <section class="games">
-<article style="--edge:#2f8bffaa"><img src="epoch.jpg" alt="A village of tiled houses around a campfire in Epoch" width="960" height="540"><div><h2>Epoch</h2><p>Lead your people from the Stone Age to beyond.</p><p class="mb">Free, 50 MB download</p></div></article>
-<article style="--edge:#ffa133aa"><img src="grid-and-grave.jpg" alt="Friends riding a jeep through a small town in Grid &amp; Grave" width="960" height="540"><div><h2>Grid &amp; Grave</h2><p>Survive the dead, alone or with friends.</p><p class="mb">Free, 850 MB download</p></div></article>
+<article style="--edge:#2f8bffaa"><img src="epoch.jpg" alt="A village of tiled houses around a campfire in Epoch" width="960" height="540"><div><h2>Epoch</h2><p>Lead your people from the Stone Age to beyond.</p><ul><li>Take one town through seven ages</li><li>Hold off orcs and elves</li><li>Build a rocket and launch it</li></ul><p class="mb">Free. 50 MB download, 160 MB installed.</p></div><ul class="shots"><li><a class="film" href="https://www.youtube.com/shorts/Um2bOToPXr0"><img src="epoch-video.jpg" alt="A rocket lifting off beside a forest in Epoch" width="900" height="900" loading="lazy"><span>Video on YouTube</span></a></li><li><a href="epoch-first-town.jpg"><img src="epoch-first-town.jpg" alt="A wooden hall and a watch fire in an early Epoch town" width="900" height="900" loading="lazy"></a></li><li><a href="epoch-night.jpg"><img src="epoch-night.jpg" alt="Elves attacking a town at night in Epoch" width="900" height="900" loading="lazy"></a></li><li><a href="epoch-space-age.jpg"><img src="epoch-space-age.jpg" alt="A Space Age town with domed houses in Epoch" width="900" height="900" loading="lazy"></a></li></ul></article>
+<article style="--edge:#ffa133aa"><img src="grid-and-grave.jpg" alt="Friends riding a jeep through a small town in Grid &amp; Grave" width="960" height="540"><div><h2>Grid &amp; Grave</h2><p>Survive the dead, alone or with friends.</p><ul><li>Up to ten players in one world</li><li>Everyone who plays together needs the same version</li><li>Contains zombie violence and blood</li></ul><p class="mb">Free. About 910 MB download, 1 GB installed.</p></div><ul class="shots"><li><a class="film" href="https://www.youtube.com/shorts/lgMP2ZXLkGA"><img src="grave-video.jpg" alt="Zombies running down a street at night in Grid &amp; Grave" width="900" height="900" loading="lazy"><span>Video on YouTube</span></a></li><li><a href="grave-crowd.jpg"><img src="grave-crowd.jpg" alt="A crowd of zombies filling a street in Grid &amp; Grave" width="660" height="660" loading="lazy"></a></li><li><a href="grave-evening.jpg"><img src="grave-evening.jpg" alt="A town street on a golden evening in Grid &amp; Grave" width="560" height="560" loading="lazy"></a></li><li><a href="grave-bike.jpg"><img src="grave-bike.jpg" alt="A survivor with a backpack riding a motorbike in Grid &amp; Grave" width="900" height="900" loading="lazy"></a></li></ul></article>
 </section>
 <section class="info">
 <div><h2>What you need</h2><p>A PC with 64-bit Windows 10 or 11.</p><p>Grid &amp; Grave also needs a graphics card with DirectX 12.</p></div>
-<div><h2>What’s new</h2><p><a href="https://github.com/rizgamesai26/epoch-game/releases">Epoch updates</a></p><p><a href="https://github.com/rizgamesai26/grid-and-grave/releases">Grid &amp; Grave updates</a></p></div>
+<div><h2>What’s new</h2><p><a href="https://github.com/rizgamesai26/epoch-game/releases">Epoch updates</a></p><p><a href="https://github.com/rizgamesai26/grid-and-grave/releases">Grid &amp; Grave updates</a></p><p><a href="https://github.com/rizgamesai26/riz-games/releases">Launcher updates</a></p></div>
 <div><h2>Contact</h2><p>Questions, ideas or a bug? Leave a comment on <a href="https://www.youtube.com/@rizgamesai26">our YouTube channel</a>.</p></div>
 </section>
-<details><summary>Windows shows a warning when I open it</summary><p>The launcher is new, so Windows may say it doesn’t recognise the publisher. Only continue if you downloaded it from this page: choose “More info”, then “Run anyway”.</p></details>
 <footer><p><a href="privacy.html">Privacy</a> · <a href="https://github.com/rizgamesai26/grid-and-grave/releases/download/2026.12.24.9/Player-licence.txt">Grid &amp; Grave player licence</a></p><p>Credits for the art, sounds and open-source code come with each game.</p></footer>
 </main>
 <script>
