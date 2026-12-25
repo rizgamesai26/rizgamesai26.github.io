@@ -27,6 +27,9 @@ article img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 article div{padding:1.1rem 1.25rem 1.35rem}h2{margin:0 0 .25rem;font-size:1.6rem}
 .mb{margin-top:.5rem;font-size:.92rem;color:var(--text)}
 details{margin-top:2.5rem;color:var(--soft)}summary{cursor:pointer;color:var(--text)}details p{margin-top:.6rem;max-width:62ch}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.5rem 2.5rem;margin-top:2.75rem}
+.info h2{font-size:1.25rem}.info p+p{margin-top:.4rem}.info a,footer a{color:var(--cyan)}a:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
+footer{margin-top:2.5rem;font-size:.92rem;color:var(--soft)}footer p{max-width:62ch}footer p+p{margin-top:.4rem}
 @media(max-width:34rem){header{grid-template-columns:1fr;gap:1.25rem}}
 </style></head>
 <body><main>
@@ -40,8 +43,13 @@ details{margin-top:2.5rem;color:var(--soft)}summary{cursor:pointer;color:var(--t
 <article style="--edge:#2f8bffaa"><img src="epoch.jpg" alt="A village of tiled houses around a campfire in Epoch" width="960" height="540"><div><h2>Epoch</h2><p>Lead your people from the Stone Age to beyond.</p><p class="mb">Free, 50 MB download</p></div></article>
 <article style="--edge:#ffa133aa"><img src="grid-and-grave.jpg" alt="Friends riding a jeep through a small town in Grid &amp; Grave" width="960" height="540"><div><h2>Grid &amp; Grave</h2><p>Survive the dead, alone or with friends.</p><p class="mb">Free, 850 MB download</p></div></article>
 </section>
+<section class="info">
+<div><h2>What you need</h2><p>A PC with 64-bit Windows 10 or 11.</p><p>Grid &amp; Grave also needs a graphics card with DirectX 12.</p></div>
+<div><h2>What’s new</h2><p><a href="https://github.com/rizgamesai26/epoch-game/releases">Epoch updates</a></p><p><a href="https://github.com/rizgamesai26/grid-and-grave/releases">Grid &amp; Grave updates</a></p></div>
+<div><h2>Contact</h2><p>Questions, ideas or a bug? Leave a comment on <a href="https://www.youtube.com/@rizgamesai26">our YouTube channel</a>.</p></div>
+</section>
 <details><summary>Windows shows a warning when I open it</summary><p>The launcher is new, so Windows may say it doesn’t recognise the publisher. Only continue if you downloaded it from this page: choose “More info”, then “Run anyway”.</p></details>
-<p style="margin-top:2.5rem;font-size:.92rem"><a href="privacy.html" style="color:inherit">Privacy</a></p>
+<footer><p><a href="privacy.html">Privacy</a> · <a href="https://github.com/rizgamesai26/grid-and-grave/releases/download/2026.12.24.9/Player-licence.txt">Grid &amp; Grave player licence</a></p><p>Credits for the art, sounds and open-source code come with each game.</p></footer>
 </main>
 <script>
 if (/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) document.body.classList.add('on-phone');
