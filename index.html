@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Riz Games: free PC games made with AI</title>
+<title>Riz Games Ai 26: free PC games made with AI</title>
 <meta name="description" content="Two free Windows games made with AI: Epoch and Grid &amp; Grave. One small launcher installs them and keeps them up to date.">
-<meta property="og:title" content="Riz Games: free PC games made with AI"><meta property="og:description" content="Epoch and Grid &amp; Grave. Free for Windows."><meta property="og:image" content="https://rizgamesai26.github.io/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://rizgamesai26.github.io/"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Riz Games Ai 26: free PC games made with AI"><meta property="og:description" content="Epoch and Grid &amp; Grave. Free for Windows."><meta property="og:image" content="https://rizgamesai26.github.io/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://rizgamesai26.github.io/"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
 <style>
 :root{--ink:#070a1c;--text:#eef3ff;--soft:#b4bfe0;--amber:#ffa133;--cyan:#4fe0ff;--violet:#8a4dff}
@@ -13,6 +13,7 @@ header{display:grid;grid-template-columns:auto 1fr;gap:1.5rem 2.5rem;align-items
 header img{width:clamp(7rem,26vw,15rem);aspect-ratio:1;border-radius:50%;box-shadow:0 0 3.5rem #3f7bff66}
 h1{font-size:clamp(2.1rem,6.4vw,3.9rem);line-height:1.04;margin:0 0 .6rem;text-wrap:balance}
 p{margin:0;color:var(--soft);max-width:44ch}
+.name{color:var(--amber);font-size:1.2rem;font-weight:700;margin-bottom:.35rem}
 .get{margin:2rem 0 2.75rem}
 .button{display:inline-block;background:linear-gradient(90deg,#ffb545,#ff8a1c);color:#141a2c;font-weight:700;font-size:1.25rem;text-decoration:none;padding:.95rem 1.9rem;border-radius:99px;box-shadow:0 .4rem 2rem #ff8a1c55}
 .button:hover{filter:brightness(1.08)}.button:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
@@ -29,13 +30,21 @@ article img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 article>div{padding:1.1rem 1.25rem 1.35rem}h2{margin:0 0 .25rem;font-size:1.6rem}
 article ul:not(.shots){margin:.7rem 0 0;padding-left:1.15rem;color:var(--soft)}.mb{margin-top:.5rem;font-size:.92rem;color:var(--text)}
 .warn{margin-top:1.1rem;max-width:34rem;border:1px solid #b4bfe055;border-radius:1rem;padding:.7rem 1.1rem;color:var(--soft)}summary{cursor:pointer;color:var(--text)}.get .warn p{margin-top:.6rem;max-width:62ch}summary:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
-.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.5rem 2.5rem;margin-top:2.75rem}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1.5rem 2.5rem;margin-top:2.75rem}
 .info h2{font-size:1.25rem}.info p+p{margin-top:.4rem}.info a,footer a{color:var(--cyan)}a:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
+.how{margin-top:3rem}.how>h2{font-size:1.9rem;margin-bottom:.9rem}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.5rem}
+.card{border:1px solid #b4bfe033;border-radius:1.25rem;background:#0d1330;padding:1.1rem 1.25rem 1.3rem}.card h3{margin:0 0 .5rem;font-size:1.25rem}.card p+p,.card ol+p{margin-top:.6rem}
+.card a,.more a{color:var(--cyan)}.card b{color:var(--text)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:.35rem 1rem;margin:0 0 .8rem}dt{color:var(--text);font-weight:700}dd{margin:0;color:var(--soft)}
+ol{margin:0;padding-left:1.3rem;color:var(--soft)}ol li+li{margin-top:.35rem}
+.videos{display:grid;grid-template-columns:repeat(2,minmax(0,18rem));gap:1.5rem}.videos a{position:relative;display:block;border-radius:1.25rem;overflow:hidden}.videos img{display:block;width:100%;aspect-ratio:1;object-fit:cover}.videos a:hover img{filter:brightness(1.1)}
+.more{margin-top:.9rem}
 footer{margin-top:2.5rem;font-size:.92rem;color:var(--soft)}footer p{max-width:62ch}footer p+p{margin-top:.4rem}
-@media(max-width:34rem){header{grid-template-columns:1fr;gap:1.25rem}}
+@media(max-width:34rem){.videos{gap:.75rem}.videos span{font-size:.95rem}header{grid-template-columns:1fr;gap:1.25rem}}
 </style></head>
 <body><main>
-<header><img src="core.png" alt="" width="360" height="360"><div><h1>Free PC games, made with AI</h1><p>One small launcher installs both games and keeps them up to date.</p></div></header>
+<header><img src="core.png" alt="" width="360" height="360"><div><p class="name">Riz Games Ai 26</p><h1>Free PC games, made with AI</h1><p>One small launcher installs both games and keeps them up to date.</p></div></header>
 <section class="get">
 <a class="button" href="https://github.com/rizgamesai26/riz-games/releases/latest/download/RizGames-Setup.exe">Download for Windows</a>
 <p class="size">Free, no account needed. For Windows 10 or 11. The launcher is about 4 MB; you choose which games to install.</p>
@@ -46,14 +55,25 @@ footer{margin-top:2.5rem;font-size:.92rem;color:var(--soft)}footer p{max-width:6
 <article style="--edge:#2f8bffaa"><img src="epoch.jpg" alt="A village of tiled houses around a campfire in Epoch" width="960" height="540"><div><h2>Epoch</h2><p>Lead your people from the Stone Age to beyond.</p><ul><li>Take one town through seven ages</li><li>Hold off orcs and elves</li><li>Build a rocket and launch it</li></ul><p class="mb">Free. 50 MB download, 160 MB installed.</p></div><ul class="shots"><li><a class="film" href="https://www.youtube.com/shorts/Um2bOToPXr0"><img src="epoch-video.jpg" alt="A rocket lifting off beside a forest in Epoch" width="900" height="900" loading="lazy"><span>Video on YouTube</span></a></li><li><a href="epoch-first-town.jpg"><img src="epoch-first-town.jpg" alt="A wooden hall and a watch fire in an early Epoch town" width="900" height="900" loading="lazy"></a></li><li><a href="epoch-night.jpg"><img src="epoch-night.jpg" alt="Elves attacking a town at night in Epoch" width="900" height="900" loading="lazy"></a></li><li><a href="epoch-space-age.jpg"><img src="epoch-space-age.jpg" alt="A Space Age town with domed houses in Epoch" width="900" height="900" loading="lazy"></a></li></ul></article>
 <article style="--edge:#ffa133aa"><img src="grid-and-grave.jpg" alt="Friends riding a jeep through a small town in Grid &amp; Grave" width="960" height="540"><div><h2>Grid &amp; Grave</h2><p>Survive the dead, alone or with friends.</p><ul><li>Up to ten players in one world</li><li>Everyone who plays together needs the same version</li><li>Contains zombie violence and blood</li></ul><p class="mb">Free. About 910 MB download, 1 GB installed.</p></div><ul class="shots"><li><a class="film" href="https://www.youtube.com/shorts/lgMP2ZXLkGA"><img src="grave-video.jpg" alt="Zombies running down a street at night in Grid &amp; Grave" width="900" height="900" loading="lazy"><span>Video on YouTube</span></a></li><li><a href="grave-crowd.jpg"><img src="grave-crowd.jpg" alt="A crowd of zombies filling a street in Grid &amp; Grave" width="660" height="660" loading="lazy"></a></li><li><a href="grave-evening.jpg"><img src="grave-evening.jpg" alt="A town street on a golden evening in Grid &amp; Grave" width="560" height="560" loading="lazy"></a></li><li><a href="grave-bike.jpg"><img src="grave-bike.jpg" alt="A survivor with a backpack riding a motorbike in Grid &amp; Grave" width="900" height="900" loading="lazy"></a></li></ul></article>
 </section>
+<section class="how"><h2>How to play</h2><div class="cols">
+<div class="card"><h3>Epoch</h3><dl><dt>Left click</dt><dd>choose people, or drag around a group</dd><dt>Right click</dt><dd>send them to move, gather, build or fight</dd><dt>W A S D</dt><dd>move the view</dd><dt>Mouse wheel</dt><dd>zoom</dd><dt>L, then E</dt><dd>look through someone’s eyes, then control them</dd><dt>P</dt><dd>pause</dd></dl><p>The game shows you what to build first.</p></div>
+<div class="card"><h3>Grid &amp; Grave</h3><dl><dt>W A S D</dt><dd>walk; Shift runs, Space jumps</dd><dt>E</dt><dd>search, pick up and use things</dd><dt>Left click</dt><dd>hit or shoot</dd><dt>Right click</dt><dd>block</dd><dt>Tab</dt><dd>backpack and crafting</dd><dt>F</dt><dd>flashlight</dd></dl><p>All keys are in the game under “How to play”, and you can change them.</p></div>
+</div></section>
+<section class="how"><h2>Good to know</h2><div class="cols">
+<div class="card"><h3>Play Grid &amp; Grave with friends</h3><ol><li>One of you starts a world, presses Esc and chooses “Play with friends”, then “Let friends join”.</li><li>The game shows a code. Send it to your friends.</li><li>They choose “Join a friend” on the title screen and type the code.</li></ol><p>Up to ten can play, from anywhere. <b>Give the code only to people you trust, and never post it in public.</b></p></div>
+<div class="card"><h3>Updates and removing</h3><p>The launcher keeps itself up to date and tells you when a game has a new version.</p><p>To remove a game, open Windows Settings, then Apps, and uninstall it there. Your saved games stay on your PC, also after an update.</p></div>
+</div></section>
+<section class="how"><h2>Videos</h2><div class="videos"><a class="film" href="https://www.youtube.com/shorts/A87a9N7qdcg"><img src="two-games-video.jpg" alt="Zombies running down a street at night in Grid &amp; Grave" width="720" height="720" loading="lazy"><span>I asked AI for a game. It made two.</span></a><a class="film" href="https://www.youtube.com/shorts/xj7MVD3o6tk"><img src="launcher-video.jpg" alt="The Riz Games logo above a town in Epoch" width="720" height="720" loading="lazy"><span>AI made these PC games, and they’re free</span></a></div>
+<p class="more">New videos come out on <a href="https://www.youtube.com/@rizgamesai26">our YouTube channel</a>.</p></section>
 <section class="info">
+<div><h2>Who makes these games</h2><p>Riz Games Ai 26 is an independent maker of free PC games.</p><p>“Made with AI” means that AI helps build them, mostly by writing the code. We come up with the ideas, play the games and decide what stays.</p></div>
 <div><h2>What you need</h2><p>A PC with 64-bit Windows 10 or 11.</p><p>Grid &amp; Grave also needs a graphics card with DirectX 12.</p></div>
 <div><h2>What’s new</h2><p><a href="https://github.com/rizgamesai26/epoch-game/releases">Epoch updates</a></p><p><a href="https://github.com/rizgamesai26/grid-and-grave/releases">Grid &amp; Grave updates</a></p><p><a href="https://github.com/rizgamesai26/riz-games/releases">Launcher updates</a></p></div>
 <div><h2>Contact</h2><p>Questions, ideas or a bug? Leave a comment on <a href="https://www.youtube.com/@rizgamesai26">our YouTube channel</a>.</p></div>
 </section>
-<footer><p><a href="privacy.html">Privacy</a> · <a href="https://github.com/rizgamesai26/grid-and-grave/releases/download/2026.12.24.9/Player-licence.txt">Grid &amp; Grave player licence</a></p><p>Credits for the art, sounds and open-source code come with each game.</p></footer>
+<footer><p>Riz Games Ai 26 · <a href="privacy.html">Privacy</a> · <a href="https://github.com/rizgamesai26/grid-and-grave/releases/download/2026.12.24.9/Player-licence.txt">Grid &amp; Grave player licence</a></p><p>Credits for the art, sounds and open-source code come with each game.</p></footer>
 </main>
 <script>
 if (/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) document.body.classList.add('on-phone');
-document.querySelector('.phone button').onclick = async e => { const url = 'https://rizgamesai26.github.io/'; try { if (navigator.share) await navigator.share({ title: 'Riz Games', url }); else { await navigator.clipboard.writeText(url); e.target.textContent = 'Link copied'; } } catch {} };
+document.querySelector('.phone button').onclick = async e => { const url = 'https://rizgamesai26.github.io/'; try { if (navigator.share) await navigator.share({ title: 'Riz Games Ai 26', url }); else { await navigator.clipboard.writeText(url); e.target.textContent = 'Link copied'; } } catch {} };
 </script></body></html>
